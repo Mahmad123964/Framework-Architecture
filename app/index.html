@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Demo App</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <button id="nav-item-link" data-testid="nav-item-link">Items</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="item-list-view">
+      <h1>Items</h1>
+      <button id="item-create-button" data-testid="item-create-button">Add Item</button>
+      <table data-testid="item-list">
+        <tbody id="item-rows"></tbody>
+      </table>
+    </section>
+
+    <section id="item-form-view" hidden>
+      <h1 id="item-form-title">Add Item</h1>
+      <form id="item-form">
+        <label>
+          Name
+          <input data-testid="item-form-name" name="name" required />
+        </label>
+        <label>
+          Description
+          <input data-testid="item-form-description" name="description" />
+        </label>
+        <button type="submit" id="item-form-save-button" data-testid="item-form-save-button">Save</button>
+        <button type="button" id="item-form-cancel-button" data-testid="item-form-cancel-button">Cancel</button>
+      </form>
+    </section>
+
+    <div id="delete-confirm-dialog" hidden>
+      <p>Delete this item?</p>
+      <button id="confirm-delete-button" data-testid="confirm-delete-button">Delete</button>
+      <button id="cancel-delete-button" data-testid="cancel-delete-button">Cancel</button>
+    </div>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

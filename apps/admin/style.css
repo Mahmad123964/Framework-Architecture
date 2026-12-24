@@ -1,0 +1,8 @@
+body { font-family: sans-serif; margin: 2rem; max-width: 900px; }
+header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; }
+header input { width: 320px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 2rem; }
+td, th { border-bottom: 1px solid #ddd; padding: 0.5rem; text-align: left; }
+section h2 { margin-top: 0; }
+.status-suspended { color: #b00020; font-weight: 600; }
+.status-active { color: #0a7d2c; }

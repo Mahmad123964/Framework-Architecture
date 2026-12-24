@@ -1,0 +1,17 @@
+{
+  "nav.home": "Home",
+  "nav.pricing": "Pricing",
+  "nav.estimate": "Cost Estimator",
+  "home.headline": "Run your field service business from one place",
+  "home.subhead": "Scheduling, invoicing and customer records — built for small teams, not Fortune 500s.",
+  "home.cta": "Start free",
+  "pricing.headline": "Simple, honest pricing",
+  "pricing.free.name": "Free",
+  "pricing.free.desc": "For solo operators just getting started.",
+  "pricing.pro.name": "Pro",
+  "pricing.pro.desc": "For growing teams who need more seats and automation.",
+  "estimate.headline": "Estimate a job's cost in seconds",
+  "estimate.area.label": "Area (sq ft)",
+  "estimate.rate.label": "Rate per sq ft ($)",
+  "estimate.result": "Estimated cost: {amount}"
+}

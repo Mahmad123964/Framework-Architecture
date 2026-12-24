@@ -1,0 +1,4 @@
+body { font-family: sans-serif; margin: 2rem; }
+table { width: 100%; border-collapse: collapse; }
+td, th { border-bottom: 1px solid #ddd; padding: 0.5rem; text-align: left; }
+[hidden] { display: none !important; }

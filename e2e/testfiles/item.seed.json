@@ -1,0 +1,4 @@
+[
+  { "id": "seed-001", "name": "Sample Widget", "description": "A seeded example item" },
+  { "id": "seed-002", "name": "Sample Gadget", "description": "Another seeded example item" }
+]

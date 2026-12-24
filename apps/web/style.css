@@ -1,0 +1,7 @@
+body { font-family: sans-serif; margin: 2rem; }
+table { width: 100%; border-collapse: collapse; }
+td, th { border-bottom: 1px solid #ddd; padding: 0.5rem; text-align: left; }
+.app-text-field { display: block; margin-bottom: 0.75rem; }
+.app-text-field span { display: block; font-size: 0.85rem; margin-bottom: 0.25rem; }
+.error { color: #b00020; }
+[hidden] { display: none !important; }

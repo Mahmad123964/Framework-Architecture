@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output (regenerate with `npm run build` where applicable)
+apps/website/pages/
+packages/*/dist/
+*.tsbuildinfo
+
+# Test artifacts
+test-results/
+blob-report/
+playwright-report/
+tests/blob-report/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

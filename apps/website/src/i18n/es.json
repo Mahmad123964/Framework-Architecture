@@ -1,0 +1,17 @@
+{
+  "nav.home": "Inicio",
+  "nav.pricing": "Precios",
+  "nav.estimate": "Calculadora de costos",
+  "home.headline": "Gestiona tu negocio de servicios desde un solo lugar",
+  "home.subhead": "Programación, facturación y clientes — pensado para equipos pequeños.",
+  "home.cta": "Empieza gratis",
+  "pricing.headline": "Precios simples y honestos",
+  "pricing.free.name": "Gratis",
+  "pricing.free.desc": "Para quienes recién empiezan por su cuenta.",
+  "pricing.pro.name": "Pro",
+  "pricing.pro.desc": "Para equipos en crecimiento que necesitan más asientos y automatización.",
+  "estimate.headline": "Calcula el costo de un trabajo en segundos",
+  "estimate.area.label": "Área (m²)",
+  "estimate.rate.label": "Tarifa por m² ($)",
+  "estimate.result": "Costo estimado: {amount}"
+}

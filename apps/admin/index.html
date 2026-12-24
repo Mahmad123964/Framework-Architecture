@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Internal Admin Panel</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Internal Admin Panel</h1>
+    <label>
+      Admin token
+      <input id="admin-token-input" data-testid="admin-token-input" placeholder="adminUserId:authority (e.g. bob:staff-admin)" />
+    </label>
+  </header>
+
+  <main>
+    <section>
+      <h2>Accounts</h2>
+      <form id="account-create-form" data-testid="account-create-form">
+        <input data-testid="account-name-input" name="name" placeholder="Account name" required />
+        <button type="submit" data-testid="account-create-button">Create account</button>
+      </form>
+      <table data-testid="accounts-table">
+        <thead><tr><th>Name</th><th>Plan</th><th>Status</th><th>Actions</th></tr></thead>
+        <tbody id="accounts-rows"></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Feature Flags</h2>
+      <table data-testid="flags-table">
+        <thead><tr><th>Key</th><th>Enabled</th><th>Actions</th></tr></thead>
+        <tbody id="flags-rows"></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Audit Log</h2>
+      <table data-testid="audit-table">
+        <thead><tr><th>When</th><th>Actor</th><th>Action</th><th>Target</th></tr></thead>
+        <tbody id="audit-rows"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

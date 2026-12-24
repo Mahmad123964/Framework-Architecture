@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Frontend Data Layers Demo</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main>
+    <section id="task-list-view">
+      <h1>Tasks</h1>
+      <app-button id="task-create-button" data-testid="task-create-button">Add Task</app-button>
+      <table data-testid="task-list">
+        <tbody id="task-rows"></tbody>
+      </table>
+    </section>
+
+    <section id="task-form-view" hidden></section>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
